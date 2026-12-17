@@ -216,14 +216,13 @@ def post_to_linkedin_pyautogui(image_data, text=None):
         print("Esperando 30 segundos tras cargar la imagen...")
         time.sleep(30)
 
-        # e) dejar presionado shift y presionar 6 veces tab, soltar shift, presionar enter y esperar 20 segundos
+        # e) dejar presionado shift y presionar 1 veces tab, soltar shift, presionar enter y esperar 20 segundos
         focus_browser()
         time.sleep(0.5)
-        print("Presionando Shift+Tab 6 veces y luego Enter...")
+        print("Presionando Shift+Tab 1 vez y luego Enter...")
         pyautogui.keyDown('shift')
-        for _ in range(6):
-            pyautogui.press('tab')
-            time.sleep(0.2)
+        pyautogui.press('tab')
+        time.sleep(0.2)
         pyautogui.keyUp('shift')
         time.sleep(0.2)
         pyautogui.press('enter')
